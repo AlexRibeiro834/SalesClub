@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NORDE | Onboarding Founders</title>
+    <meta name="description" content="Aplicação fechada para Especialistas B2B. O maior clube corporativo do Nordeste.">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body style="background-color: var(--bg-color);">
+    <!-- Header Otimizado para Conversão -->
+    <header class="navbar" style="background: rgba(17, 24, 32, 0.95); border-bottom: 1px solid var(--glass-border);">
+        <div class="container" style="justify-content: space-between;">
+            <a href="index.html" class="logo" style="text-decoration: none;">
+                <i class="fas fa-bolt"></i> NORDE<span style="color: var(--primary-color);">.</span>
+            </a>
+            <div class="nav-actions">
+                <button class="btn btn-outline" style="border-radius: 6px; padding: 6px 12px; font-size: 0.85rem;" onclick="alert('Suporte B2B: Atendimento prioritário para Membros em onboarding@norde.com.br')"><i class="fas fa-headset"></i> Tire suas Dúvidas</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="video-background-container">
+        <!-- Stock Video Corporativo Premium -->
+        <video autoplay loop muted playsinline class="video-element">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-business-people-walking-in-a-lobby-of-a-modern-building-4113-large.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+
+        <div style="position: relative; z-index: 10; padding: 20px; width: 100%; display: flex; flex-direction: column; align-items: center;">
+            <div style="text-align: center; margin-top: 80px; margin-bottom: 20px; max-width: 700px;">
+                <h1 style="font-size: 3rem; color: var(--text-main); margin-bottom: 10px; text-shadow: 0 4px 20px rgba(0,0,0,0.8);">O Convite para o <span style="color: var(--primary-color);">Inner Circle</span>.</h1>
+                <p style="font-size: 1.2rem; color: var(--text-muted); text-shadow: 0 2px 10px rgba(0,0,0,1);">Junte-se à mesa diretora comercial do Nordeste. Apenas os top 5% influenciadores de negócios passam pela curadoria NORDE.</p>
+            </div>
+
+            <!-- Multi step form -->
+            <div class="multi-step-form">
+                <!-- Passo 1 -->
+                <div id="step-1" class="step-content active">
+                    <h3 style="color: var(--primary-color); margin-bottom: 5px;"><i class="fas fa-id-card"></i> Passo 1: O Perfil</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">Mapeamos seu nível de network pela sua rede ativa principal.</p>
+                    <div class="form-group">
+                        <label>Nome do Líder ou Especialista</label>
+                        <input type="text" id="app-name" placeholder="Ex: Rodrigo Carvalho" required>
+                    </div>
+                    <div class="form-group">
+                        <label>E-mail de Contato C-Level</label>
+                        <input type="email" id="app-email" placeholder="ceo@empresa.com.br">
+                    </div>
+                    <div class="form-group">
+                        <label>Seu LinkedIn Pessoal (Avaliável)</label>
+                        <input type="text" id="app-linkedin" placeholder="https://linkedin.com/in/... ">
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 15px;" onclick="nextStep(2)">Estruturar Arquitetura <i class="fas fa-arrow-right" style="margin-left: 8px;"></i></button>
+                </div>
+
+                <!-- Passo 2 -->
+                <div id="step-2" class="step-content">
+                    <h3 style="color: var(--primary-color); margin-bottom: 5px;"><i class="fas fa-briefcase"></i> Passo 2: Dominância</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">Defina seu pilar de autoridade corporativa perante o mercado.</p>
+                    <div class="form-group">
+                        <label>Sua principal entrega técnica para as empresas:</label>
+                        <select id="app-specialty">
+                            <option>Vendas e Estruturação Comercial (Máquinas)</option>
+                            <option>Gestão de Tráfego e Marketing B2B</option>
+                            <option>Tecnologia Corporativa e SaaS</option>
+                            <option>Fusões, Aquisições e Finanças (M&A)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; padding: 15px; background: rgba(0,0,0,0.4); border: 1px solid var(--glass-border); border-radius: 8px;">
+                            <input type="checkbox" id="app-empresa" style="width: 20px; height: 20px; accent-color: var(--primary-color);">
+                            Eu possuo minha própria Assessoria/Empresa (CNPJ)
+                        </label>
+                    </div>
+                    <div style="display: flex; gap: 10px; margin-top: 15px;">
+                        <button class="btn btn-outline" style="flex: 1;" onclick="nextStep(1)"><i class="fas fa-undo"></i> Voltar</button>
+                        <button class="btn btn-primary" style="flex: 2;" onclick="nextStep(3)">Ir para o Dossiê <i class="fas fa-arrow-right" style="margin-left: 8px;"></i></button>
+                    </div>
+                </div>
+
+                <!-- Passo 3 -->
+                <div id="step-3" class="step-content">
+                    <h3 style="color: var(--primary-color); margin-bottom: 5px;"><i class="fas fa-chart-bar"></i> Passo 3: Skin in the Game</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">A prova irrefutável de Autoridade. Descreva seu maior feito B2B.</p>
+                    <div class="form-group">
+                        <label>Métricas de Resultado (ROI/Crescimento do Cliente):</label>
+                        <textarea id="app-cases" rows="4" placeholder="Fui responsável por implementar o HubSpot na empresa XYZ, resultando em um lift comercial de 37% em 6 meses, o que destravou R$12M de faturamento adicionais."></textarea>
+                    </div>
+                    <div class="form-group">
+                         <label style="display: flex; align-items: flex-start; gap: 10px; font-size: 0.85rem; color: #fca5a5;">
+                            <input type="checkbox" id="app-terms" style="margin-top: 3px; accent-color: #fca5a5;">
+                            Certifico sob rígida auditoria a veracidade total dos resultados declarados acima para deliberação do quadro NORDE.
+                        </label>
+                    </div>
+                    <div style="display: flex; gap: 10px; margin-top: 15px;">
+                        <button class="btn btn-outline" style="flex: 1;" onclick="nextStep(2)">Voltar</button>
+                        <button class="btn btn-primary" style="flex: 2; border: 1px solid var(--primary-color); font-weight: 700;" onclick="submitApply()"><i class="fas fa-lock"></i> Selar Inscrição Vip</button>
+                    </div>
+                </div>
+
+                <!-- Passo de Sucesso -->
+                <div id="step-success" class="step-content text-center" style="text-align: center; padding: 30px 0;">
+                    <i class="fas fa-check-circle" style="font-size: 5rem; color: var(--primary-color); margin-bottom: 20px; filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.4));"></i>
+                    <h2 style="color: var(--text-main); margin-bottom: 10px;">Recepção Confirmada</h2>
+                    <p style="color: var(--text-muted); font-size: 1.1rem; line-height: 1.5;">O seu Dossiê de Autoridade B2B acaba de ser posicionado na mesa do Board de Curadores.</p>
+                    <p style="color: var(--text-muted); margin-top: 20px; font-size: 0.95rem;">Nosso comitê fará o escrutínio do seu portfólio no próprio LinkedIn declarado. Você deve receber um sinal positivo dentro do ciclo de 24h úteis.</p>
+                    <button class="btn btn-outline" style="margin-top: 30px; width: 100%;" onclick="window.location.href='index.html'">Retornar ao Mercado Oficial</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function nextStep(stepNumber) {
+            document.querySelectorAll('.step-content').forEach(el => {
+                el.classList.remove('active');
+            });
+            document.getElementById('step-' + stepNumber).classList.add('active');
+        }
+
+        function submitApply() {
+            const termsBox = document.getElementById('app-terms');
+            if(!termsBox.checked) {
+                alert('Aviso do Board: Você deve atestar sob auditoria a veracidade civil do case para habilitar o seu ingresso na NORDE.');
+                return;
+            }
+            
+            // Submissão Front-End State
+            document.querySelectorAll('.step-content').forEach(el => {
+                el.classList.remove('active');
+            });
+            document.getElementById('step-success').classList.add('active');
+        }
+    </script>
+</body>
+</html>
