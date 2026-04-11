@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NORDE | A Autoridade B2B do Nordeste</title>
+    <meta name="description" content="A plataforma premium para conectar marcas aos maiores influenciadores do Brasil.">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-bolt"></i> NORDE<span style="color: var(--primary-color);">.</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#home">Início</a>
+                <a href="#influencers">Influenciadores</a>
+                <a href="#about">Como funciona</a>
+                <a href="#pricing">Preços</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-outline" style="border-radius: 6px; font-weight: 500; font-size: 0.9rem; padding: 8px 16px;">Sou um Especialista</a>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h1 class="animate-up" style="max-width: 1000px;">A autoridade que sua empresa precisa para dominar o mercado B2B no <span>Nordeste</span>.</h1>
+                <p class="animate-up delay-1" style="font-size: 1.3rem;">Conectamos seu SaaS ou Consultoria aos líderes de opinião que influenciam os decisores da nossa região. Gere confiança, reduza o CAC e acelere suas vendas.</p>
+                <div class="hero-actions animate-up delay-2" style="margin-top: 30px; margin-bottom: 50px;">
+                    <button class="btn btn-primary btn-lg" style="font-size: 1.1rem; padding: 16px 32px;"><i class="fas fa-search" style="margin-right: 8px;"></i> Explorar Especialistas agora</button>
+                </div>
+                
+                <div class="hero-search animate-up delay-3" style="background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 20px; padding: 30px; max-width: 900px; margin: 0 auto; position: relative; overflow: hidden;">
+                    <i class="fas fa-map-marked-alt" style="position: absolute; right: -20px; bottom: -20px; font-size: 12rem; color: var(--primary-glow); opacity: 0.1; z-index: 0;"></i>
+                    <h3 style="color: var(--text-main); margin-bottom: 20px; font-weight: 500; text-align: left; position: relative; z-index: 1;">Explore por Expertise Regional:</h3>
+                    <div class="filters expertise-filters" style="display: flex; justify-content: flex-start; gap: 15px; flex-wrap: wrap; position: relative; z-index: 1; margin-bottom: 20px;">
+                        <button class="filter-btn active" data-filter="todos">Todas as Áreas</button>
+                        <button class="filter-btn" data-filter="vendas">Vendas & CRM</button>
+                        <button class="filter-btn" data-filter="marketing">Marketing Digital</button>
+                        <button class="filter-btn" data-filter="gestao">Gestão & Liderança</button>
+                        <button class="filter-btn" data-filter="financas">Finanças Empresariais</button>
+                    </div>
+                    <div class="filters location-filters" style="display: flex; justify-content: flex-start; gap: 10px; flex-wrap: wrap; position: relative; z-index: 1; border-top: 1px solid var(--glass-border); padding-top: 15px;">
+                        <span style="color: var(--text-muted); font-size: 0.9rem; margin-right: 10px; align-self: center;"><i class="fas fa-map-marker-alt"></i> Polo:</span>
+                        <button class="filter-btn active" data-city="todos" style="padding: 5px 12px; font-size: 0.85rem;">Todo o Nordeste</button>
+                        <button class="filter-btn" data-city="fortaleza" style="padding: 5px 12px; font-size: 0.85rem;">Fortaleza</button>
+                        <button class="filter-btn" data-city="recife" style="padding: 5px 12px; font-size: 0.85rem;">Recife</button>
+                        <button class="filter-btn" data-city="salvador" style="padding: 5px 12px; font-size: 0.85rem;">Salvador</button>
+                        <button class="filter-btn" data-city="natal" style="padding: 5px 12px; font-size: 0.85rem;">Natal</button>
+                        <button class="filter-btn" data-city="saoluis" style="padding: 5px 12px; font-size: 0.85rem;">São Luís</button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-bg-accent"></div>
+        </section>
+
+        <section class="curatorship" style="background: var(--primary-color); padding: 20px 0; border-top: 1px solid rgba(255,255,255,0.1); border-bottom: 1px solid rgba(255,255,255,0.1);">
+            <div class="container" style="text-align: center;">
+                <h4 style="color: #000; font-size: 1.1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;"><i class="fas fa-shield-alt" style="margin-right: 10px;"></i> Apenas 5% dos influenciadores de negócios do Nordeste passam em nossa curadoria de autoridade.</h4>
+            </div>
+        </section>
+
+        <section id="influencers" class="influencers section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Parceiros em Destaque</h2>
+                    <div class="filters">
+                        <button class="filter-btn active">Todos</button>
+                        <button class="filter-btn">Vendas</button>
+                        <button class="filter-btn">Marketing</button>
+                        <button class="filter-btn">Tecnologia</button>
+                    </div>
+                </div>
+                <div style="margin-bottom: 30px; text-align: center;">
+                    <h3 id="grid-dynamic-title" style="color: var(--text-main); font-weight: 400; font-size: 1.5rem; display: inline-block; padding-bottom: 10px; border-bottom: 2px solid var(--primary-color);">Líderes de Opinião em Todo o Nordeste</h3>
+                </div>
+                <div class="influencer-grid" id="influencer-list">
+                    <div class="empty-state" id="empty-state-grid">
+                        <i class="fas fa-search-minus"></i>
+                        <h3 style="color: var(--text-main); margin-bottom: 10px;">Nossa curadoria para este setor é rigorosa.</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 25px; max-width: 500px; margin-left: auto; margin-right: auto;">No momento, estamos validando novos especialistas para garantir o padrão NORDE.</p>
+                        <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                            <button class="btn btn-primary" onclick="alert('E-mail cadastrado na Waitlist!')">Avise-me quando aprovado</button>
+                            <button class="btn btn-outline" onclick="alert('Obrigado pela indicação!')">Indique um Especialista</button>
+                        </div>
+                    </div>
+                    <div class="influencer-card" data-category="vendas" data-city="fortaleza">
+                        <div class="card-img" style="height: 250px; position: relative;">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80" alt="KOL B2B" style="width: 100%; height: 100%; object-fit: cover;">
+                            <span class="badge" style="background: var(--surface-color); color: var(--primary-color); border: 1px solid var(--primary-color);"><i class="fas fa-check-circle"></i> Verificado</span>
+                        </div>
+                        <div class="card-info">
+                            <h3>Ricardo Almeida</h3>
+                            <p class="category" style="color: var(--primary-color); font-weight: 500;">Estratégia Comercial</p>
+                            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 10px;"><i class="fas fa-map-marker-alt"></i> Fortaleza, CE</p>
+                            <div class="stats" style="flex-direction: column; gap: 10px; margin-bottom: 25px;">
+                                <span><i class="fas fa-briefcase" style="color: var(--text-muted); width: 20px;"></i> Público: 85% C-Level</span>
+                                <span><i class="fas fa-chart-line" style="color: var(--text-muted); width: 20px;"></i> Alta Autoridade em Vendas</span>
+                            </div>
+                            <button class="btn btn-card btn-profile" style="width: 100%;">Explorar Perfil</button>
+                        </div>
+                    </div>
+                    <div class="influencer-card" data-category="marketing" data-city="recife">
+                        <div class="card-img" style="height: 250px; position: relative;">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80" alt="KOL B2B" style="width: 100%; height: 100%; object-fit: cover;">
+                            <span class="badge" style="background: var(--surface-color); color: var(--primary-color); border: 1px solid var(--primary-color);"><i class="fas fa-check-circle"></i> Verificado</span>
+                        </div>
+                        <div class="card-info">
+                            <h3>Mariana Costa</h3>
+                            <p class="category" style="color: var(--primary-color); font-weight: 500;">Marketing B2B</p>
+                            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 10px;"><i class="fas fa-map-marker-alt"></i> Recife, PE</p>
+                            <div class="stats" style="flex-direction: column; gap: 10px; margin-bottom: 25px;">
+                                <span><i class="fas fa-briefcase" style="color: var(--text-muted); width: 20px;"></i> Decisores Varejo</span>
+                                <span><i class="fas fa-bullseye" style="color: var(--text-muted); width: 20px;"></i> Converte Líderes Regionais</span>
+                            </div>
+                            <button class="btn btn-card btn-profile" style="width: 100%;">Explorar Perfil</button>
+                        </div>
+                    </div>
+                    <div class="influencer-card" data-category="gestao" data-city="salvador">
+                        <div class="card-img" style="height: 250px; position: relative;">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=80" alt="KOL B2B" style="width: 100%; height: 100%; object-fit: cover;">
+                            <span class="badge" style="background: var(--surface-color); color: var(--primary-color); border: 1px solid var(--primary-color);"><i class="fas fa-check-circle"></i> Verificado</span>
+                        </div>
+                        <div class="card-info">
+                            <h3>Felipe Rocha</h3>
+                            <p class="category" style="color: var(--primary-color); font-weight: 500;">Gestão de SaaS</p>
+                            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 10px;"><i class="fas fa-map-marker-alt"></i> Salvador, BA</p>
+                            <div class="stats" style="flex-direction: column; gap: 10px; margin-bottom: 25px;">
+                                <span><i class="fas fa-briefcase" style="color: var(--text-muted); width: 20px;"></i> Público: 90% Tech/IT</span>
+                                <span><i class="fas fa-laptop-code" style="color: var(--text-muted); width: 20px;"></i> Autoridade em Escala</span>
+                            </div>
+                            <button class="btn btn-card btn-profile" style="width: 100%;">Explorar Perfil</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta section-padding">
+            <div class="container">
+                <div class="cta-box">
+                    <h2 style="color: var(--text-main);">O ROI de grandes marcas começa aqui.</h2>
+                    <p style="color: var(--text-muted);">Utilize nossa inteligência de dados regional para encontrar o Especialista que fala com o seu decisor de compra.</p>
+                    <button id="btn-diagnostic" class="btn btn-primary btn-lg" style="margin-top: 20px;">Iniciar Diagnóstico de Marca B2B</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="saas-stack section-padding" style="background: var(--bg-color); border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border); text-align: center;">
+            <div class="container">
+                <h3 style="color: var(--text-muted); text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; margin-bottom: 30px;">Stack Recomendada (SaaS Parceiros)</h3>
+                <div style="display: flex; gap: 40px; justify-content: center; opacity: 0.5; font-size: 2.5rem; flex-wrap: wrap;">
+                    <i class="fab fa-hubspot"></i>
+                    <i class="fas fa-project-diagram"></i>
+                    <i class="fab fa-salesforce"></i>
+                    <i class="fab fa-mailchimp"></i>
+                </div>
+                <p style="margin-top: 30px; font-size: 0.95rem; font-weight: 600;"><a href="#" style="color: var(--primary-color); text-decoration: none;">Contrate o software e escolha o Implementador ideal na plataforma <i class="fas fa-arrow-right" style="font-size: 0.8rem; margin-left: 5px;"></i></a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-bolt"></i> NORDE<span style="color: var(--primary-color);">.</span>
+                    </div>
+                    <p>A maior plataforma de conexão entre empresas e parceiros de execução B2B do Nordeste.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Ecossistema</h4>
+                    <a href="#">Como Funciona</a>
+                    <a href="#">Assessorias Comerciais</a>
+                    <a href="#">Agências Parceiras</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Recursos SaaS</h4>
+                    <a href="#">CRMs Recomendados</a>
+                    <a href="#">Automação de Vendas</a>
+                    <a href="#">Ferramentas de Marketing</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Privacidade</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NORDE. Todos os direitos reservados.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Profile Modal -->
+    <div class="modal-overlay" id="modal-profile">
+        <div class="modal-content">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <h2 style="margin-bottom: 10px; color: var(--primary-color);">Perfil do Especialista</h2>
+            <h3 id="modal-profile-name" style="margin-bottom: 20px;">Nome</h3>
+            <div style="background: rgba(0,0,0,0.3); padding: 20px; border-radius: 10px; border: 1px solid var(--glass-border); margin-bottom: 20px;">
+                <h4 style="color: #fca5a5; margin-bottom: 10px;"><i class="fas fa-exclamation-triangle"></i> Transparência de Portfólio (CNAE)</h4>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Me declaro impedido de promover concorrentes diretos no segmento de varejo focado em SaaS de ponto de venda.</p>
+            </div>
+            <button class="btn btn-primary" style="width: 100%;">Solicitar Conexão Business</button>
+        </div>
+    </div>
+
+    <!-- Diagnostic Modal -->
+    <div class="modal-overlay" id="modal-diagnostic">
+        <div class="modal-content">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <div id="diagnostic-form-wrapper">
+                <h2 style="margin-bottom: 10px; color: var(--primary-color);">Diagnóstico de Marca B2B</h2>
+                <p style="color: var(--text-muted); margin-bottom: 25px;">O que sua empresa busca estruturar hoje?</p>
+                <div class="form-group">
+                    <label>Área de Foco</label>
+                    <select>
+                        <option>Estruturar Máquina de Vendas</option>
+                        <option>Implantar Software/CRM</option>
+                        <option>Estratégia e Posicionamento</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Tamanho do Time Comercial</label>
+                    <select>
+                        <option>1-5 pessoas</option>
+                        <option>6-20 pessoas</option>
+                        <option>21+ pessoas</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary btn-submit-diagnostic" style="width: 100%;">Mapear Especialistas B2B</button>
+            </div>
+            
+            <div id="diagnostic-success" class="hidden" style="text-align: center; padding: 30px 0;">
+                <i class="fas fa-check-circle" style="font-size: 4rem; color: var(--primary-color); margin-bottom: 20px;"></i>
+                <h2 style="color: var(--text-main); margin-bottom: 15px;">Diagnóstico Recebido</h2>
+                <p style="color: var(--text-muted);">Sua solicitação está em análise prioritária por nossa mesa de curadoria. Retornaremos em até 24h úteis.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Specialist App Modal -->
+    <div class="modal-overlay" id="modal-app">
+        <div class="modal-content">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <div id="app-form-wrapper">
+                <h2 style="margin-bottom: 10px; color: var(--primary-color);">Prova de Skin in the Game</h2>
+                <p style="color: var(--text-muted); margin-bottom: 25px;">Apenas 5% dos aplicantes são aprovados. Valide sua autoridade corporativa.</p>
+                <div class="form-group">
+                    <label>LinkedIn URL</label>
+                    <input type="text" placeholder="https://linkedin.com/in/..."/>
+                </div>
+                <div class="form-group">
+                    <label>Maior Case B2B (Faturamento/ROI)</label>
+                    <textarea placeholder="Descreva brevemente um projeto de impacto real." rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label style="display: flex; align-items: center; gap: 10px; font-size: 0.85rem;">
+                        <input type="checkbox" style="width: auto;"/>
+                        Confirmo minha aptidão técnica e ausência de falsos cases.
+                    </label>
+                </div>
+                <button class="btn btn-outline btn-submit-app" style="width: 100%;">Submeter para Curadoria</button>
+            </div>
+
+            <div id="app-success" class="hidden" style="text-align: center; padding: 30px 0;">
+                <i class="fas fa-shield-alt" style="font-size: 4rem; color: var(--primary-color); margin-bottom: 20px;"></i>
+                <h2 style="color: var(--text-main); margin-bottom: 15px;">Dossiê Enviado</h2>
+                <p style="color: var(--text-muted);">Sua solicitação está em análise prioritária por nossa mesa de curadoria. Retornaremos em até 24h úteis.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
